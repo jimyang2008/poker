@@ -13,7 +13,7 @@ Bet `S` into pot `P` (the pot before the bet), and you call `S`:
 
 Worked prices:
 - `20261206#1`: shove of 3-4x the pot, so you needed about 43-44%.
-- `20261206#2`: with the pot about 126BB and a 100BB shove (an assumption), about 31%.
+- `20261206#2`: pot about the same as the shove, so about 33% (owner's facts).
 
 ## 2. Count combos, not feelings
 For each river bet, list the hands that play the line this way and count them:

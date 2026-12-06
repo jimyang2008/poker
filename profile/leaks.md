@@ -60,9 +60,9 @@ Calls a large turn bet or raise, then folds the river to an all-in when the rive
 - Fix rule: before calling the turn, decide what you will do against a river shove for each common river card. If the answer is fold, either fold the turn, or find the price that makes the call worth it without the river. Write the river plan in the hand's ANALYSIS line.
 - Status: watch. Promote to active with a third hand. Sizes and pot odds in both hands are unconfirmed.
 
-## L9 — Folding the best hand to river aggression · active · 2 hands
+## L9 — Folding the best hand to river aggression · watch · 2 hands
 Folds a strong one-pair hand to a big river bet or shove after calling earlier streets. In the first hand the maniac showed a bluff. In the second the button did not deny a missed flush draw. Opponents can learn that a big river bet folds you out.
 - Evidence: 20261206#1, 20261206#2 (live MTT). Showdown confirmed in the first, unconfirmed in the second.
 - Fix rule: price the call (equity needed = bet / (pot + 2 x bet)), count the bluff combos against the value combos, and call when the bluffs are plentiful and the price is right. Missed draws are the main bluff source on boards where a draw was possible. See `knowledge/bluff-catching.md`.
 - Tension with L1: the older hands pay off strong lines. The common skill is counting combos and doing the price math, not a general habit of calling more or less. Do not over-correct into calling every shove.
-- Caveat: two hands are a small sample, and one result does not make a decision wrong.
+- Caveat: two hands are a small sample, and one result does not make a decision wrong. With the pot and stack facts (2026-12-06), both river folds were close (about 43% and about 33% needed), so L9 is on watch until more hands show a pattern.
