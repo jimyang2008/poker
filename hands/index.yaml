@@ -363,3 +363,27 @@
   tags: [5-handed, trips, river-bet, value-bet, "who-calls"]
   leaks: [L2]
   lesson: Bad river bet. Only Kx (or maybe 7x) can call, and Kx would raise, so the bet gets called only by better hands.
+
+- id: 20261206#1
+  file: 20261206.md
+  hero: "Ac A?"
+  position: EP
+  blinds: "100/200 (approx., ante unknown)"
+  stack: unknown
+  street_of_error: unknown (river fold and turn call under review)
+  outcome: folded (river). Hero folded the best hand; the maniac showed a bluff afterwards.
+  tags: [live-mtt, early-level, aces, multiway, flush-completes, nut-flush-blocker, turn-donk, river-allin, river-overbet, bluff-catch, maniac, villain-showed-bluff, pending-pot-size]
+  leaks: [L9, L8]
+  lesson: null  # pending; a close call at about 43% needed, but a pattern with 20261206#2
+
+- id: 20261206#2
+  file: 20261206.md
+  hero: KK
+  position: unknown (out of position postflop)
+  blinds: unknown
+  stack: unknown
+  street_of_error: unknown (turn call, river fold, flop check and open size under review)
+  outcome: folded (river). Probably folded the best hand; villain did not deny a missed flush draw (unconfirmed).
+  tags: [live-mtt, kings, multiway, paired-board, flop-check, turn-bet, turn-raise-call, river-allin, missed-draw-bluff, fold, pending-pot-size]
+  leaks: [L9, L8]
+  lesson: null  # pending; same call-turn-fold-river pattern as 20261206#1

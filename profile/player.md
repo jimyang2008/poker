@@ -4,7 +4,10 @@ Facts only. Sources in parentheses. `unknown` means ask the owner. Update this f
 
 ## Known
 - Plays Texas Hold'em. Hand log runs from 2020-06-12 to 2022-11-06 (`hands/`).
-- Format is probably tournament or chip-stack play: large chip stacks, antes (e.g. 100/300(300)), short-stack shoves (inferred from hands). Confirm with the owner.
+- Format (owner, 2026-12-06): live MTT (multi-table tournament) on weekends at a local club, one buy-in only (no re-entry). Blinds go up every 30 minutes.
+- Starting stack: the owner said "big blind or 500 big blind" (dictation unclear), so unknown. Ask for the exact starting stack and blind structure.
+- Field: many experienced regulars, plus a few very loose, very aggressive players with deep bankrolls.
+- Self-assessment: passive and tight. This matches the hand log, where leaks like `L4` (passive at shallow stacks) and `L6` (folding when odds say continue) show up.
 - Studies theory: heads-up NL ranges and bet sizing (`knowledge/heads-up.md`), GTO and solver concepts, the Qian Suan course (`knowledge/qiansuan.md`, in Chinese).
 - Stated principles (`knowledge/principles.md`): never give up until forced all-in; play advantage rather than disadvantage; avoid unnecessary risk and prefer initiating over responding; bet a polarized range and check a linear one.
 - Builds a simulator (`tools/poker-sim/`) to test strategy ideas, so is comfortable with code and YAML.
@@ -14,10 +17,11 @@ Facts only. Sources in parentheses. `unknown` means ask the owner. Update this f
 - Tends to value-bet and raise too small (`L3`), and to pay off strong lines (`L1`). See `profile/leaks.md`.
 
 ## Open questions
-1. Cash games or tournaments? Online or live? Stakes or buy-ins?
-2. How long have you played, and how many hours per month now?
-3. Results so far: winning, losing or break-even? Any records (bankroll, tracker)?
-4. What do you think your biggest weaknesses are?
-5. Goals: win rate, stakes, steadier play, or mastering solver tools? Timeline?
-6. Which tools do you own (PioSolver, GTO+, trackers) or play on?
-7. Have you played since 2022-11? Willing to log hands again?
+1. Exact starting stack and blind levels, ante structure, buy-in amount and payout structure (how many places paid)?
+2. How long have you played, and how many tournaments per month?
+3. Results so far: cashes, final tables, break-even? Any records?
+4. Biggest weaknesses in your own view (beyond "passive and tight")?
+5. Goals: cash more often, win more, steadier play, or mastering solver tools? Timeline?
+6. Which tools do you own (PioSolver, GTO+, trackers)?
+
+Answered: format (live MTT, one buy-in), field (strong regulars plus loose-aggressive deep-pocketed players), style (passive, tight).
