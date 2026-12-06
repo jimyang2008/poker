@@ -1,0 +1,21 @@
+# Study plan
+
+Derived from `profile/leaks.md`. Priorities follow the leaks with the most evidence. Revise after each review. Last updated 2026-12-06 (first version, before the owner answered the open questions in `profile/player.md`).
+
+## Priorities
+1. **L3 — raise sizing with strong hands.** Learn the draw-denial formula, then practice. Memorize `knowledge/sizing-vs-draws.md`. For every strong-hand decision in a hand review, write the raise size the formula gives and compare it to what was played.
+2. **L1 — paying off strong lines.** For every call of a large bet or raise, write the list of hands that play it this way and how many beat you. Use the "WHO CALLS?" line in `hands/TEMPLATE.md` for river bets.
+3. **L4/L5 — stack depth discipline.** Make a one-page push/fold and call-off chart by stack in big blinds. Source it from a solver or a published Nash chart. Do not write numbers from memory. Convert every logged stack to big blinds when reviewing.
+4. **L6 — implied odds and commitment.** Collect examples of suited connectors that were correct to call and of pot-committed folds.
+
+## Drills
+- Every logged hand needs a LESSON line and a leak tag. Hands with no lesson (20210613#1, 20211128#1, 20221106#1) should get one when the owner recalls them.
+- Once a month, rerun the review in `CLAUDE.md` and update leak statuses.
+- Use `tools/poker-sim` to test the sizing rule: simulate a flush draw against the minimum raise and against the formula size.
+
+## Reading and tools (from the owner's own notes)
+- Qian Suan section on solver study: range, hand and combo strategy analysis, then node-locking (`knowledge/qiansuan.md`).
+- Solvers named there: PioSolver, SimplePostflop, GTO+. Trackers: Hand2Note, Holdem Manager 3, PokerTracker 4.
+
+## Blocked on the owner
+- Answers to the open questions in `profile/player.md` (format, stakes, results, goals) will change these priorities.

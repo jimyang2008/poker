@@ -1,0 +1,365 @@
+# Structured index of hand reviews. One entry per hand.
+# Source text lives in hands/<file>; this file only adds tags and the owner's lesson, condensed.
+# id = <file date>#<order in file>. Never renumber. Unknown fields are `unknown`; inferred ones are marked (inferred).
+# leaks: ids defined in profile/leaks.md. lesson: null means the owner recorded none.
+# outcome: won | lost | folded | split | unknown. It is filled only when the file shows it.
+
+- id: 20200612#1
+  file: 20200612.md
+  hero: "66"
+  position: MP
+  blinds: "100/200"
+  stack: 3200
+  street_of_error: preflop
+  outcome: won (inferred from showdown board)
+  tags: [multiway, limped-pot, flop-allin, isolation]
+  leaks: [L4]
+  lesson: Should have shoved preflop to isolate a single player.
+
+- id: 20210507#1
+  file: 20210507.md
+  hero: QcQs
+  position: UTG+1
+  blinds: "100/300(300)"
+  stack: unknown
+  street_of_error: preflop, river
+  outcome: lost
+  tags: [3bet, overpair, river-allin, full-house]
+  leaks: [L3, L1]
+  lesson: 3-bet was too small; cannot fold-proof a losing hand after the river paired the board and villain shoved.
+
+- id: 20210509#1
+  file: 20210509.md
+  hero: A9s
+  position: SB
+  blinds: "300/600"
+  stack: 12000
+  street_of_error: preflop
+  outcome: unknown
+  tags: [short-stack, limped-pot, AXs, turn-allin]
+  leaks: [L4]
+  lesson: A short stack should shove preflop with AXs.
+
+- id: 20210509#2
+  file: 20210509.md
+  hero: KQo
+  position: BB
+  blinds: unknown
+  stack: unknown
+  street_of_error: river
+  outcome: unknown
+  tags: [two-pair, river-call, paired-board]
+  leaks: [L1]
+  lesson: Fold the river; too many losing hands in the range (AA, AK, KK beat KQ).
+
+- id: 20210509#3
+  file: 20210509.md
+  hero: 67o
+  position: BB
+  blinds: "100/100(100)"
+  stack: unknown
+  street_of_error: preflop
+  outcome: folded
+  tags: [implied-odds, limp-then-raise]
+  leaks: [L6]
+  lesson: Could have called given implied odds.
+
+- id: 20210522#1
+  file: 20210522.md
+  hero: 3c6c
+  position: CO
+  blinds: "300/600"
+  stack: unknown
+  street_of_error: preflop
+  outcome: folded
+  tags: [suited-connector, implied-odds, blind-allin-opponent, missed-full-house]
+  leaks: [L6]
+  lesson: Against a player who shoves blind, call 2000 with a suited connector for the implied odds.
+
+- id: 20210529#1
+  file: 20210529.md
+  hero: "22"
+  position: BB
+  blinds: unknown
+  stack: unknown
+  street_of_error: preflop
+  outcome: unknown
+  tags: [short-stack-opponent, small-pair, paired-flop, raise-flop]
+  leaks: [L4]
+  lesson: 22 is too weak postflop; shove over the short-stack open to get a fold.
+
+- id: 20210530#1
+  file: 20210530.md
+  hero: AQo
+  position: UTG
+  blinds: "limp 100 pot"
+  stack: unknown
+  street_of_error: preflop
+  outcome: lost
+  tags: [limp-3bet, 4bet-allin, multiway, KK]
+  leaks: [L1]
+  lesson: After a limp, 3-bet, then 4-bet shove into a multiway pot, no worse hand than QQ+/AKs will do it; fold.
+
+- id: 20210605#1
+  file: 20210605.md
+  hero: AKo
+  position: unknown
+  blinds: "1000/2000"
+  stack: unknown
+  street_of_error: flop
+  outcome: unknown
+  tags: [missed-flop, AKo, flop-allin]
+  leaks: [L5]
+  lesson: After missing the flop, just fold. (Hero's seat in the log is unclear; ask the owner.)
+
+- id: 20210605#2
+  file: 20210605.md
+  hero: K5
+  position: BTN
+  blinds: unknown
+  stack: unknown
+  street_of_error: turn
+  outcome: unknown
+  tags: [limped-pot, check-allin, trips]
+  leaks: [L1]
+  lesson: A check-all-in shows great hand strength.
+
+- id: 20210605#3
+  file: 20210605.md
+  hero: "22"
+  position: MP
+  blinds: unknown
+  stack: unknown
+  street_of_error: flop
+  outcome: unknown
+  tags: [small-pair, paired-flop, multiway, cbet]
+  leaks: []
+  lesson: A paired flop does not favor an open plus continuation bet.
+
+- id: 20210613#1
+  file: 20210613.md
+  hero: TJo
+  position: MP
+  blinds: "100/100(100)"
+  stack: unknown
+  street_of_error: flop
+  outcome: folded
+  tags: [multiway, flop-raise, straight-draw]
+  leaks: []
+  lesson: null  # the owner asked "should MP call 4000 instead of fold?" and recorded no answer
+
+- id: 20210627#1
+  file: 20210627.md
+  hero: A6o
+  position: BTN
+  blinds: "1000/3000/3000"
+  stack: unknown
+  street_of_error: flop
+  outcome: unknown
+  tags: [raise-sizing, draw-protection, odds-math]
+  leaks: [L3]
+  lesson: Raise at least (Pot + 4*Bet)/3 to leave a draw 4:1 or worse. See knowledge/sizing-vs-draws.md.
+
+- id: 20210627#2
+  file: 20210627.md
+  hero: "33"
+  position: MP
+  blinds: unknown
+  stack: unknown
+  street_of_error: river
+  outcome: lost
+  tags: [multiway, bluff, river-bet, small-pair]
+  leaks: [L2]
+  lesson: To bluff as if a draw got there, the bet must stop curious callers, but no need to jam.
+
+- id: 20210703#1
+  file: 20210703.md
+  hero: 3d4d
+  position: MP
+  blinds: "100/200"
+  stack: unknown
+  street_of_error: flop
+  outcome: lost (inferred; villain showed the nut flush)
+  tags: [made-straight, flush-draw, raise-sizing, charge-draw]
+  leaks: [L3]
+  lesson: Should have raised big on the flop to charge the flush draw.
+
+- id: 20210710#1
+  file: 20210710.md
+  hero: KQo
+  position: UTG+1
+  blinds: "100/200/200"
+  stack: unknown
+  street_of_error: preflop
+  outcome: lost (inferred; villain showed JJ)
+  tags: [squeeze, dominated-hand, float]
+  leaks: [L7]
+  lesson: Don't float a flop; the mistake was calling preflop. Fold there.
+
+- id: 20210717#1
+  file: 20210717.md
+  hero: AdQs
+  position: MP
+  blinds: "400/800"
+  stack: unknown
+  street_of_error: flop
+  outcome: unknown
+  tags: [top-two-pair, nut-flush-draw, raise-sizing, charge-draw]
+  leaks: [L3]
+  lesson: The flop raise was not enough to stop the flush draw; needed to go all-in.
+
+- id: 20210808#1
+  file: 20210808.md
+  hero: AdKd
+  position: UTG
+  blinds: "100/100"
+  stack: unknown
+  street_of_error: preflop, turn
+  outcome: lost (inferred; villain showed 66 full house)
+  tags: [nut-flush, 4bet-pot, punish-draw, paired-board]
+  leaks: [L3]
+  lesson: Re-raise preflop; bet the turn to punish the draw.
+
+- id: 20210821#1
+  file: 20210821.md
+  hero: Ah6h
+  position: UTG+1
+  blinds: unknown
+  stack: unknown
+  street_of_error: river
+  outcome: lost
+  tags: [limped-pot, one-card-full-house, river-call]
+  leaks: [L1]
+  lesson: Fold ace-high when the board holds a one-card full house.
+
+- id: 20210827#1
+  file: 20210827.md
+  hero: Kd6d
+  position: BB
+  blinds: "100/300/300"
+  stack: unknown
+  street_of_error: turn, river
+  outcome: lost
+  tags: [nut-flush, paired-board, river-allin, full-house]
+  leaks: [L1, L2]
+  lesson: When HJ calls the turn and is not scared of the flush on a paired board, a full house is likely; check-fold.
+
+- id: 20210829#1
+  file: 20210829.md
+  hero: AKo
+  position: BTN
+  blinds: "200/500"
+  stack: 45000
+  street_of_error: preflop
+  outcome: split (inferred; both held AKo)
+  tags: [4bet-allin, AKo, avoidable-risk]
+  leaks: [L5]
+  lesson: Should fold to be safe.
+
+- id: 20210918#1
+  file: 20210918.md
+  hero: AQo
+  position: CO
+  blinds: "100/100"
+  stack: unknown
+  street_of_error: river
+  outcome: lost (inferred; villain showed QT)
+  tags: [3bet-pot, river-call, bluff-catch, big-raise]
+  leaks: [L1]
+  lesson: Don't catch bluffs when the price is too expensive.
+
+- id: 20210924#1
+  file: 20210924.md
+  hero: JJ
+  position: UTG
+  blinds: "100/300/300"
+  stack: unknown
+  street_of_error: preflop
+  outcome: lost (inferred; runner-runner two pair for AdKd)
+  tags: [preflop-allin, medium-pair, avoidable-risk]
+  leaks: [L5]
+  lesson: JJ is not big enough to shove preflop; call and fold to any high card on the flop.
+
+- id: 20211114#1
+  file: 20211114.md
+  hero: KQs
+  position: MP
+  blinds: "100/200/200"
+  stack: unknown
+  street_of_error: turn
+  outcome: lost (inferred; villain showed 77)
+  tags: [trips, check-allin, paired-board]
+  leaks: [L1]
+  lesson: A check then all-in against an obvious big hand means you are likely behind; decide by pot odds vs win rate.
+
+- id: 20211114#2
+  file: 20211114.md
+  hero: Q9
+  position: BTN
+  blinds: "200/500/500"
+  stack: unknown
+  street_of_error: flop
+  outcome: folded
+  tags: [top-pair, flush-draw, pot-commitment, flop-allin]
+  leaks: [L6]
+  lesson: Facing an all-in on a flush-draw flop after betting, call if already committed enough (3100 in, 12000 left).
+
+- id: 20211128#1
+  file: 20211128.md
+  hero: AKo
+  position: CO
+  blinds: "100/100/0"
+  stack: unknown
+  street_of_error: unknown
+  outcome: lost (inferred; villain showed a 9J full house)
+  tags: [3bet-pot, top-pair, river-call, full-house]
+  leaks: []
+  lesson: null
+
+- id: 20211205#1
+  file: 20211205.md
+  hero: Ac9c
+  position: MP
+  blinds: "500/1000/1000"
+  stack: 30000
+  street_of_error: flop
+  outcome: folded
+  tags: [short-stack, flop-raise, donk-bet, range-reading, allin-over-donk]
+  leaks: [L4]
+  lesson: BB's likely range (46x, 33x, 55x, 35x, 39x, 59x) means a mini-raise gains nothing at this stack depth; push all-in, since 9x has outs even against two pair.
+
+- id: 20211218#1
+  file: 20211218.md
+  hero: AdAc
+  position: UTG+1
+  blinds: "100/200/200"
+  stack: 24000
+  street_of_error: preflop
+  outcome: lost (inferred; villain showed 88 and no club came)
+  tags: [aces, limped-pot, 3bet, raise-sizing, flop-allin]
+  leaks: [L3]
+  lesson: Raise too little preflop; raise an extra 1/5 of pot-plus-stack (about 8800 total) so the opponent has to decide shove or fold.
+
+- id: 20221106#1
+  file: 20221106.md
+  hero: 2s2d
+  position: BB
+  blinds: "100/300+300"
+  stack: unknown
+  street_of_error: unknown
+  outcome: unknown
+  tags: [5-handed, small-pair, turn-raise, multiway]
+  leaks: []
+  lesson: null
+
+- id: 20221106#2
+  file: 20221106.md
+  hero: As7s
+  position: BB
+  blinds: "100/300+300"
+  stack: unknown
+  street_of_error: river
+  outcome: unknown
+  tags: [5-handed, trips, river-bet, value-bet, "who-calls"]
+  leaks: [L2]
+  lesson: Bad river bet. Only Kx (or maybe 7x) can call, and Kx would raise, so the bet gets called only by better hands.
