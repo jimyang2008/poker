@@ -5,7 +5,10 @@ Facts only. Sources in parentheses. `unknown` means ask the owner. Update this f
 ## Known
 - Plays Texas Hold'em. Hand log runs from 2020-06-12 to 2022-11-06 (`hands/`).
 - Format (owner, 2026-12-06): live MTT (multi-table tournament) on weekends at a local club, one buy-in only (no re-entry). Blinds go up every 30 minutes.
-- Starting stack: the owner said "big blind or 500 big blind" (dictation unclear), so unknown. Ask for the exact starting stack and blind structure.
+- Starting stack: 400-500 big blinds (owner, 2026-12-06). Exact blind structure and ante still unknown.
+- Open ranges: see `profile/ranges.md`. UTG: 77+, AJo+, all suited two-Broadway hands (TJs+, including KQs). BTN: 22+, all Ax, K8o+, K2s+, suited connectors 56s+, offsuit connectors 89o+.
+- Payouts (owner, 2026-12-06): about the top 1/10 of entries are paid, so the number of paid places depends on the field: 14 places for 140 entries, 20 for 200. Minimum cash is about 1000 credits, one regular buy-in (owner: "a 14 people payout would be 1000 credits for 14": the last paid place receives 1000 credits). So the first cash returns a regular entry and gains 200 credits on an early-bird entry. First prize (owner, 2026-12-06): MTT tickets that can be exchanged for roughly 40000-50000 credits, which is about 40-50 regular buy-ins, or about 20-25% of the gross pool of a 200-entry field at 1000 credits each. The payouts between first and the minimum cash are unknown.
+- Buy-in (owner, 2026-12-06): weekend tournaments cost 800 credits early bird or 1000 credits regular. Credits are bought at a discount, usually 5000 RMB for 9500 credits (about 0.526 RMB per credit), so an entry costs about 421 RMB early bird or about 526 RMB regular. See `profile/results.md`.
 - Field: many experienced regulars, plus a few very loose, very aggressive players with deep bankrolls.
 - Self-assessment: passive and tight. This matches the hand log, where leaks like `L4` (passive at shallow stacks) and `L6` (folding when odds say continue) show up.
 - Studies theory: heads-up NL ranges and bet sizing (`knowledge/heads-up.md`), GTO and solver concepts, the Qian Suan course (`knowledge/qiansuan.md`, in Chinese).
@@ -17,7 +20,7 @@ Facts only. Sources in parentheses. `unknown` means ask the owner. Update this f
 - Tends to value-bet and raise too small (`L3`), and to pay off strong lines (`L1`). See `profile/leaks.md`.
 
 ## Open questions
-1. Exact starting stack and blind levels, ante structure, buy-in amount and payout structure (how many places paid)?
+1. Blind levels and ante structure, and the payouts for 2nd, 3rd and the final table? (Starting stack, buy-in, minimum cash, places paid and first prize are answered.)
 2. How long have you played, and how many tournaments per month?
 3. Results so far: cashes, final tables, break-even? Any records?
 4. Biggest weaknesses in your own view (beyond "passive and tight")?

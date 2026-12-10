@@ -13,3 +13,6 @@ Append-only. Newest entries at the bottom. One entry per session or review.
 - Second weekend hand still to come.
 - Recorded the second weekend hand (`20261206#2`, KK on TT7, turn raise called, river fold) and opened leak `L8` (call turn, fold river) as `watch`. Pending: pot sizes, stacks, button's type, turn card.
 - Owner reported the first villain showed a bluff and the second did not deny a missed draw. Updated both hands, added `L9` (folding the best hand to river aggression), and wrote `knowledge/bluff-catching.md` with a step-by-step method.
+- Owner gave the format (starting stack 400-500BB) and open ranges. Added `profile/ranges.md` (current ranges, course reference, proposed changes) and `knowledge/deep-stack-mtt.md` (plan by stack depth, exploits, one-buy-in risk).
+- Owner gave the buy-in (800 credits early bird, 1000 regular, about 421 and 526 RMB at the usual credit discount). Added `profile/results.md` to track entries, finishes and ROI.
+- Owner gave the payout structure: about the top 1/10 of entries paid, minimum cash 1000 credits, first prize tickets worth roughly 40000-50000 credits (top-heavy). Added to player profile, results notes and the deep-stack note. BTN range corrected to K8o+/K2s+ (matches the course closely); other positions interpolate between UTG and BTN.

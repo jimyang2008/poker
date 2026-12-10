@@ -9,6 +9,8 @@ The owner writes in English and Chinese, and often dictates by voice (Windows vo
 | Path | What it holds | Who edits |
 |---|---|---|
 | `profile/player.md` | Who the owner is as a player: format, stakes, style, strengths, open questions | Claude, from facts the owner gives |
+| `profile/ranges.md` | The owner's current open ranges, the course reference ranges, and proposed changes | Claude, from what the owner reports |
+| `profile/results.md` | Tournament results log (entry cost, finish, cash) and ROI | Claude, from what the owner reports |
 | `profile/leaks.md` | Recurring mistakes (IDs `L1`…) with evidence, a fix rule and a status | Claude, from hand reviews |
 | `profile/study-plan.md` | Current priorities and drills, derived from the leaks | Claude |
 | `profile/progress.md` | Dated log of sessions, reviews and changes in the structure | Claude (append only) |

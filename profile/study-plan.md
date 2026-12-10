@@ -9,6 +9,8 @@ Derived from `profile/leaks.md`. Priorities follow the leaks with the most evide
 3. **L4/L5 — stack depth discipline.** Make a one-page push/fold and call-off chart by stack in big blinds. Source it from a solver or a published Nash chart. Do not write numbers from memory. Convert every logged stack to big blinds when reviewing.
 4. **L6 — implied odds and commitment.** Collect examples of suited connectors that were correct to call and of pot-committed folds.
 
+5. **Ranges for 400-500BB (new).** Review `profile/ranges.md`: add suited hands first, cut the weakest offsuit kings, and use 3-3.5BB opens. Follow the stack-depth table in `knowledge/deep-stack-mtt.md`.
+
 ## Drills
 - Every logged hand needs a LESSON line and a leak tag. Hands with no lesson (20210613#1, 20211128#1, 20221106#1) should get one when the owner recalls them.
 - Once a month, rerun the review in `CLAUDE.md` and update leak statuses.

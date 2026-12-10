@@ -9,6 +9,7 @@ Theory notes. Check here before answering a theory question, and add new theory 
 | `middle-pair.md` | English | Pairs 55-99 | What to weigh (position, players, actions). One SB example: call a raise if no high card on the flop, otherwise fold |
 | `qiansuan.md` | Chinese (中文) | Qian Suan course notes | Learning framework. Preflop: open ranges and sizes by position and stack, limp, 3-bet, squeeze, equity realization, defense vs 3-bet. Postflop: c-bet by board texture and position, SPR, 3-bet pots, multiway, turn and river play, blockers, solver learning workflow |
 | `bluff-catching.md` | English | Bluff-catching | Price math (equity needed, MDF), combo counting with blockers, missed draws as the main bluff source, villain types, plan the river before the turn call, MTT/ICM context, a checklist for river decisions. From the owner's two live MTT hands |
+| `deep-stack-mtt.md` | English | Deep-stack live MTT plan | Plan by effective stack (over 250BB, 100-250BB, 40-100BB, under 20BB), preflop range fixes, postflop with one pair, exploiting loose and aggressive players, one-buy-in risk. Not solver output |
 | `sizing-vs-draws.md` | English | Raise sizing vs draws | Formula R > (Pot + 4*Bet)/3 to price out draws. From the owner's hand 20210627 |
 
 ## Known gaps
