@@ -387,3 +387,15 @@
   tags: [live-mtt, kings, multiway, paired-board, flop-check, turn-bet, turn-raise-call, river-allin, missed-draw-bluff, fold, pending-pot-size]
   leaks: [L9, L8]
   lesson: null  # pending; same call-turn-fold-river pattern as 20261206#1
+
+- id: 20261212#1
+  file: 20261212.md
+  hero: "7s7x"
+  position: UTG+1
+  blinds: unknown
+  stack: unknown (deep, 400-500BB start)
+  street_of_error: none clear (turn call is close, about 31% needed)
+  outcome: lost about 12.5BB, river checked through. Button had 99 (overpair), won.
+  tags: [live-mtt, small-pair, underpair, multiway-to-hu, flop-call, turn-call, river-check, pot-control, passive-line, 2bb-open, pending-flop-action, lag-villain]
+  leaks: []
+  lesson: null  # pending; check cbeck vs check on the flop. Candidate passive-line pattern, watch only

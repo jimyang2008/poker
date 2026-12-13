@@ -16,3 +16,6 @@ Append-only. Newest entries at the bottom. One entry per session or review.
 - Owner gave the format (starting stack 400-500BB) and open ranges. Added `profile/ranges.md` (current ranges, course reference, proposed changes) and `knowledge/deep-stack-mtt.md` (plan by stack depth, exploits, one-buy-in risk).
 - Owner gave the buy-in (800 credits early bird, 1000 regular, about 421 and 526 RMB at the usual credit discount). Added `profile/results.md` to track entries, finishes and ROI.
 - Owner gave the payout structure: about the top 1/10 of entries paid, minimum cash 1000 credits, first prize tickets worth roughly 40000-50000 credits (top-heavy). Added to player profile, results notes and the deep-stack note. BTN range corrected to K8o+/K2s+ (matches the course closely); other positions interpolate between UTG and BTN.
+
+## 2026-12-13 — Third live MTT hand (played 2026-12-12)
+- Recorded `hands/20261212.md` (77 UTG+1, 2BB open, 854r, check-call flop and turn, river A check-check, lost to 99). Prices: flop about 17%, turn about 31%. Turn call close, not a clear mistake. No leak tagged; passive-line pattern on watch. Date and flop action (check vs c-bet) are inferred, pending the owner.
