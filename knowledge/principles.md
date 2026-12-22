@@ -30,4 +30,10 @@ For example, you can push all-in for a pair of 77 or AKo with 20+ BB. But you ca
 * Bet with medium hand or weak hand but with great potential
 * Fold junk hand
 
+## 3 bet instead of call open
+
+With a good but premium hand facing an open with callers, it is better to 3bet than just call because it can isolate the initial bet player for a simple heads-up.
+It can also render your hand a bit stronger than it actually is, and give you more room to navigate either hit or miss.
+
+If facing a large amount of 4bet, you can simply fold.
 
