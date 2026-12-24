@@ -10,7 +10,7 @@ Owner-reported on 2026-12-06 for live MTTs. The notation was dictated, so some i
 | Other positions | interpolated between UTG and BTN | Owner, 2026-12-06: "other positions can be inferred between BTN and UTG". No explicit lists, so each seat widens gradually from the UTG range toward the BTN range. Claude can write out a proposed ladder on request, marked as inferred |
 | Open size | 6BB in early position in `20261206#2`; usual size not given | Ask for the usual size by position |
 
-Context: live MTT, one buy-in, starting stack 400-500BB, 30-minute levels, many loose callers and a few loose-aggressive players (`profile/player.md`).
+Context: live MTT, one buy-in, typically starts around 125BB (owner, 2026-12-24). The 400-500BB proposals below apply to deeper games. Other context includes, 30-minute levels, many loose callers and a few loose-aggressive players (`profile/player.md`).
 
 ## Reference (from the owner's Qian Suan course notes, `knowledge/qiansuan.md`)
 | Position | Range | Notes |

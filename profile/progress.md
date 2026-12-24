@@ -24,3 +24,8 @@ Append-only. Newest entries at the bottom. One entry per session or review.
 
 - [Session notes](../knowledge/20261224-wet-board-drills.md) cover As Js, Ah Js, Ah Qh and As Ad. Updated coaching preferences and study priorities. No new live hands, results or leak evidence.
 - Next drill is BTN 9s 8s on Js 7d 6s. Give feedback immediately after the decision.
+
+## 2026-12-24 — Middle-stage MTT follow-up
+
+- Owner clarified typical 125BB starts and frequent exits around 15BB. Prioritize the pots leading there.
+- Saved [simulated Hand 3](../knowledge/20261224-40bb-aqo.md), including the Ah Qd fold versus As Qd call. Next compare 25BB and 15BB. Live results and leak counts unchanged.

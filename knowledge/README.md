@@ -12,6 +12,7 @@ Theory notes. Check here before answering a theory question, and add new theory 
 | `deep-stack-mtt.md` | English | Deep-stack live MTT plan | Plan by effective stack (over 250BB, 100-250BB, 40-100BB, under 20BB), preflop range fixes, postflop with one pair, exploiting loose and aggressive players, one-buy-in risk. Not solver output |
 | `sizing-vs-draws.md` | English | Raise sizing vs draws | Formula R > (Pot + 4*Bet)/3 to price out draws. From the owner's hand 20210627 |
 | [20261224-wet-board-drills.md](20261224-wet-board-drills.md) | English | Simulated live MTT decisions | AJs vs BTN raise, Ah blocker, Ah Qh dirty outs, AA vs BB check-raise, sizing thresholds and conditional river plans |
+| [20261224-40bb-aqo.md](20261224-40bb-aqo.md) | English | Middle-stage live MTT drill | CO versus HJ at 40BB, flat vs 3-bet, river blockers and reviewing losses before 15BB |
 
 ## Known gaps
 - No push/fold chart (needed for leak `L4`). Source one from a solver and add it as `push-fold.md`.
