@@ -1,6 +1,12 @@
 # Study plan
 
-Derived from `profile/leaks.md`. Priorities follow the leaks with the most evidence. Revise after each review. Last updated 2026-12-06 (after the first two live MTT hands).
+Derived from `profile/leaks.md`. Priorities follow the leaks with the most evidence. Revise after each review. Last updated 2026-12-24.
+
+## Current coaching focus
+
+Use the [wet-board drills](../knowledge/20261224-wet-board-drills.md) to connect L1, L3, L8 and L9. Practice TPTK and overpairs against raises. Before betting name the target, exact size and response to a raise. On the turn compare equity when ahead and behind, count clean outs and plan for river checks and bets. Test the half-pot threshold against different opponents. Give immediate advice after each decision.
+
+Next up is the BTN 9s 8s semi-bluff exercise, then 7s 6s preflop. For real sessions capture position, effective stacks, sizing, read and any showdown. Compare actual frequencies with the drills before changing leak status.
 
 ## Priorities
 0. **L9/L8 — folding the best hand to river aggression and calling the turn with no river plan** (added after the two weekend hands). Use the checklist in `knowledge/bluff-catching.md` on every river bet you face. Write the price, the combos and the river plan. Record what each villain shows down, so reads come from evidence.

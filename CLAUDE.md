@@ -54,3 +54,7 @@ The owner writes in English and Chinese, and often dictates by voice (Windows vo
 ## Gaps to fill (ask the owner when natural)
 
 See "Open questions" in `profile/player.md`: format and stakes, volume, results, self-identified weaknesses, goals. Several 2021 hands have no recorded lesson. These are listed in `hands/index.yaml` with `lesson: null`.
+
+## Coaching simulations
+
+For practice hands, see [the study plan](profile/study-plan.md) and [knowledge index](knowledge/README.md). Ask for a decision and reasoning, then give immediate street-by-street advice with sizing and a plan. Separate owner choices, hypothetical continuations and coaching estimates. Store simulations in knowledge/ and link them from the profile. Keep them out of live hand IDs, leak evidence counts and results.

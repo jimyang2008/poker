@@ -19,3 +19,8 @@ Append-only. Newest entries at the bottom. One entry per session or review.
 
 ## 2026-12-13 — Third live MTT hand (played 2026-12-12)
 - Recorded `hands/20261212.md` (77 UTG+1, 2BB open, 854r, check-call flop and turn, river A check-check, lost to 99). Prices: flop about 17%, turn about 31%. Turn call close, not a clear mistake. No leak tagged; passive-line pattern on watch. Date and flop action (check vs c-bet) are inferred, pending the owner.
+
+## 2026-12-24 — Simulated wet-board coaching
+
+- [Session notes](../knowledge/20261224-wet-board-drills.md) cover As Js, Ah Js, Ah Qh and As Ad. Updated coaching preferences and study priorities. No new live hands, results or leak evidence.
+- Next drill is BTN 9s 8s on Js 7d 6s. Give feedback immediately after the decision.

@@ -28,3 +28,10 @@ Facts only. Sources in parentheses. `unknown` means ask the owner. Update this f
 6. Which tools do you own (PioSolver, GTO+, trackers)?
 
 Answered: format (live MTT, one buy-in), field (strong regulars plus loose-aggressive deep-pocketed players), style (passive, tight).
+
+## Coaching preferences and simulated decisions — 2026-12-24
+
+Source is the [wet-board session](../knowledge/20261224-wet-board-drills.md). Owner reports frequent wet-board raises against strong pairs after opening tight in live MTTs. Use realistic hands to test self-assessment. Give immediate practical feedback, exact sizing and street-by-street reasoning after each choice. Include future streets and responses to raises.
+
+- Observed in drills: adjusts preflop to opponent type, identifies worse value targets and recognizes nut flush blockers. Called with Ah Qh but folded As Js and As Ad to large blank-turn barrels. In the AA exercise only, would call up to half pot.
+- Working hypothesis (inferred): may give more weight to redraws than to existing showdown equity, count optimistic overcard outs and discount turn calls because of possible river pressure. Test range estimates and tournament exposure separately. Opponent adjustments postflop and semi-bluff aggression remain open questions. These drills do not establish a live leak.

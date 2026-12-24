@@ -7,3 +7,5 @@ Personal Texas Hold'em knowledge base and coaching log. Hand reviews, theory not
 - Theory: [`knowledge/`](knowledge/README.md).
 - Simulator: [`tools/poker-sim/`](tools/poker-sim/README.md).
 - Working rules for the AI assistant: [`CLAUDE.md`](CLAUDE.md).
+
+- Coaching practice: [Wet-board drills, 2026-12-24](knowledge/20261224-wet-board-drills.md). [Codex instructions](AGENTS.md) point to the shared coaching rules.
