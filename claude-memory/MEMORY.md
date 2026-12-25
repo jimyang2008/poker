@@ -1,0 +1,2 @@
+- [Poker knowledge base purpose](poker-knowledge-base-purpose.md) — /ws/poker is the user's poker coaching log and tracker
+- [Poker user profile](poker-user-profile.md) — who the user is as a player and how they talk to Claude (voice dictation)
