@@ -399,3 +399,28 @@
   tags: [live-mtt, small-pair, underpair, multiway-to-hu, flop-call, turn-call, river-check, pot-control, passive-line, 2bb-open, pending-flop-action, lag-villain]
   leaks: []
   lesson: null  # pending; check cbeck vs check on the flop. Candidate passive-line pattern, watch only
+
+# Review date used for both IDs. Play date unknown.
+- id: 20261225#1
+  file: 20261225.md
+  hero: "88"
+  position: UTG+2
+  blinds: unknown
+  stack: 10 BB
+  street_of_error: unknown
+  outcome: Folded versus UTG open. UTG had AKo, flop 2 3 8.
+  tags: [live-mtt, short-stack, reshove, fold]
+  leaks: []
+  lesson: Estimate UTG opening and reshove calling ranges separately.
+
+- id: 20261225#2
+  file: 20261225.md
+  hero: "66"
+  position: BB
+  blinds: unknown
+  stack: 5 BB
+  street_of_error: none clear
+  outcome: Shoved over two limps and busted against JTo.
+  tags: [live-mtt, short-stack, limpers, shove]
+  leaks: []
+  lesson: Compare shoving against wide limps with checking against traps.

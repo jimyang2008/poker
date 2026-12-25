@@ -29,3 +29,8 @@ Append-only. Newest entries at the bottom. One entry per session or review.
 
 - Owner clarified typical 125BB starts and frequent exits around 15BB. Prioritize the pots leading there.
 - Saved [simulated Hand 3](../knowledge/20261224-40bb-aqo.md), including the Ah Qd fold versus As Qd call. Next compare 25BB and 15BB. Live results and leak counts unchanged.
+
+## 2026-12-25 — Short stacks and single-entry decisions
+
+- Reviewed [88 and 66](../hands/20261225.md). Neither decision establishes a new L4 mistake.
+- Recorded the [one-bullet policy](player.md). For future late-registration reviews, ask what would change if re-entry closed now. Separate observed changes in opponents’ ranges, chip EV, expected payout and personal risk tolerance. Keep the spending limit fixed.
